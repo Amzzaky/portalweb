@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  --background: #080a0f;
+  --foreground: #f8fbff;
+  --ink: #f8fbff;
+  --muted: #98a2b3;
+  --panel: rgba(18, 23, 33, 0.76);
+  --panel-strong: rgba(27, 33, 47, 0.9);
+  --line: rgba(255, 255, 255, 0.11);
+  --header: rgba(9, 11, 16, 0.82);
+  --control: rgba(255, 255, 255, 0.06);
+  --control-strong: rgba(255, 255, 255, 0.1);
+  --electric: #7c9cff;
+  --cyan-soft: #53f3d3;
+  --glow: 0 22px 80px rgba(36, 91, 255, 0.18);
+  --page-background:
+    radial-gradient(circle at top left, rgba(43, 109, 255, 0.2), transparent 32rem),
+    radial-gradient(circle at 70% 15%, rgba(26, 205, 185, 0.12), transparent 24rem),
+    linear-gradient(135deg, #080a0f 0%, #111620 48%, #080a0f 100%);
+}
+
+.light {
+  color-scheme: light;
+  --background: #f5f8ff;
+  --foreground: #111827;
+  --ink: #111827;
+  --muted: #667085;
+  --panel: rgba(255, 255, 255, 0.76);
+  --panel-strong: rgba(255, 255, 255, 0.92);
+  --line: rgba(17, 24, 39, 0.12);
+  --header: rgba(245, 248, 255, 0.84);
+  --control: rgba(17, 24, 39, 0.05);
+  --control-strong: rgba(17, 24, 39, 0.09);
+  --electric: #365bd6;
+  --cyan-soft: #008b7d;
+  --glow: 0 22px 80px rgba(54, 91, 214, 0.14);
+  --page-background:
+    radial-gradient(circle at top left, rgba(54, 91, 214, 0.14), transparent 32rem),
+    radial-gradient(circle at 70% 15%, rgba(0, 139, 125, 0.11), transparent 24rem),
+    linear-gradient(135deg, #f5f8ff 0%, #e9eef8 48%, #ffffff 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: var(--page-background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  transition: background 220ms ease, color 220ms ease;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: rgba(85, 133, 255, 0.55);
+  color: white;
+}
+
+@theme {
+  --font-sans: var(--font-inter);
+  --font-display: var(--font-space-grotesk);
+  --color-background: var(--background);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-line: var(--line);
+  --color-header: var(--header);
+  --color-control: var(--control);
+  --color-control-strong: var(--control-strong);
+  --color-electric: var(--electric);
+  --color-cyan-soft: var(--cyan-soft);
+  --shadow-glow: var(--glow);
+}
